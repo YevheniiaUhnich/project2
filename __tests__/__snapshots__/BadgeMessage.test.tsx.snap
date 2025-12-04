@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BadgeMessage matches snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#D5EF70",
+      "borderRadius": 99,
+      "elevation": 4,
+      "gap": 10,
+      "height": 37,
+      "justifyContent": "center",
+      "paddingHorizontal": 12,
+      "paddingVertical": 8,
+      "position": "relative",
+      "shadowColor": "#1B1C1D",
+      "shadowOffset": {
+        "height": 2,
+        "width": 0,
+      },
+      "shadowOpacity": 0.05,
+      "shadowRadius": 20,
+      "width": 306,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "color": "#4A4A4A",
+        "fontFamily": "Montserrat",
+        "fontSize": 14,
+        "fontWeight": "600",
+        "lineHeight": 21,
+      }
+    }
+  >
+    Твоя книжкова історія починається тут!
+  </Text>
+</View>
+`;

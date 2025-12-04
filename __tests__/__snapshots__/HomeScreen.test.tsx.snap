@@ -1,0 +1,923 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HomeScreen matches snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "transparent",
+      "flex": 1,
+      "flexDirection": "column",
+    }
+  }
+>
+  <BVLinearGradient
+    colors={
+      [
+        4289571583,
+        4285820911,
+      ]
+    }
+    endPoint={
+      {
+        "x": 0,
+        "y": 0,
+      }
+    }
+    locations={
+      [
+        0,
+        1,
+      ]
+    }
+    startPoint={
+      {
+        "x": 1,
+        "y": 0,
+      }
+    }
+    style={
+      {
+        "bottom": 0,
+        "left": 0,
+        "position": "absolute",
+        "right": 0,
+        "top": 0,
+      }
+    }
+  >
+    <BVLinearGradient
+      colors={
+        [
+          16777215,
+          4294769916,
+        ]
+      }
+      endPoint={
+        {
+          "x": 0,
+          "y": 1,
+        }
+      }
+      locations={
+        [
+          0.3992,
+          0.7453,
+        ]
+      }
+      startPoint={
+        {
+          "x": 0,
+          "y": 0,
+        }
+      }
+      style={
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        }
+      }
+    />
+  </BVLinearGradient>
+  <RCTSafeAreaView
+    style={
+      {
+        "backgroundColor": "transparent",
+        "flex": 1,
+      }
+    }
+  >
+    <RCTScrollView
+      contentContainerStyle={
+        {
+          "flexDirection": "column",
+          "flexGrow": 1,
+          "paddingBottom": 40,
+          "paddingTop": 20,
+          "position": "relative",
+        }
+      }
+      showsVerticalScrollIndicator={false}
+    >
+      <View>
+        <View
+          style={
+            {
+              "left": 4,
+              "position": "absolute",
+              "top": 65,
+              "zIndex": 1,
+            }
+          }
+        >
+          <Image
+            resizeMode="contain"
+            source={
+              {
+                "testUri": "../../../src/assets/images/profile-flame.png",
+              }
+            }
+            style={
+              {
+                "height": 98,
+                "width": 98,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "rgba(0, 0, 0, 0.15)",
+                "borderRadius": 99,
+                "bottom": -10,
+                "height": 17,
+                "left": 27,
+                "position": "absolute",
+                "transform": [
+                  {
+                    "rotate": "193deg",
+                  },
+                  {
+                    "scaleY": -1,
+                  },
+                  {
+                    "skewX": "40deg",
+                  },
+                ],
+                "width": 33,
+              }
+            }
+          />
+        </View>
+        <View
+          style={
+            {
+              "position": "absolute",
+              "right": 27,
+              "top": 6,
+              "zIndex": 1,
+            }
+          }
+        >
+          <Image
+            resizeMode="cover"
+            source={
+              {
+                "testUri": "../../../src/assets/images/profile-flame.png",
+              }
+            }
+            style={
+              {
+                "aspectRatio": 1,
+                "height": 147,
+                "transform": [
+                  {
+                    "scaleX": -1,
+                  },
+                ],
+                "width": 147,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "rgba(0, 0, 0, 0.15)",
+                "borderRadius": 99,
+                "bottom": -10,
+                "height": 26,
+                "position": "absolute",
+                "right": 7,
+                "transform": [
+                  {
+                    "rotate": "347deg",
+                  },
+                  {
+                    "skewX": "40deg",
+                  },
+                ],
+                "width": 48,
+              }
+            }
+          />
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "flex-start",
+              "flexDirection": "column",
+              "marginTop": 153,
+              "paddingHorizontal": 16,
+              "position": "relative",
+              "zIndex": 2,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#F4F4F4",
+                "fontSize": 16,
+                "fontWeight": "500",
+                "lineHeight": 24,
+                "marginBottom": 4,
+              }
+            }
+          >
+            Привіт👋
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#FAFAFA",
+                "fontSize": 36,
+                "fontWeight": "700",
+                "lineHeight": 42,
+                "marginBottom": 6,
+              }
+            }
+          >
+            Вітаємо у Гортай!
+          </Text>
+          <View
+            style={
+              {
+                "alignSelf": "flex-end",
+                "marginTop": 8,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#D5EF70",
+                  "borderRadius": 99,
+                  "elevation": 4,
+                  "gap": 10,
+                  "height": 37,
+                  "justifyContent": "center",
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                  "width": 306,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#4A4A4A",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "600",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Твоя книжкова історія починається тут!
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "position": "absolute",
+              "right": -16,
+              "top": 264,
+              "transform": [
+                {
+                  "scaleX": -1,
+                },
+              ],
+              "zIndex": 3,
+            }
+          }
+        >
+          <Image
+            resizeMode="contain"
+            source={
+              {
+                "testUri": "../../../src/assets/images/profile-flame.png",
+              }
+            }
+            style={
+              {
+                "height": 90,
+                "width": 90,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "rgba(0, 0, 0, 0.15)",
+                "borderRadius": 99,
+                "bottom": -8,
+                "height": 16,
+                "position": "absolute",
+                "right": 8,
+                "transform": [
+                  {
+                    "rotate": "350deg",
+                  },
+                  {
+                    "skewX": "40deg",
+                  },
+                ],
+                "width": 30,
+              }
+            }
+          />
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "column",
+              "gap": 12,
+              "marginTop": 83,
+              "position": "relative",
+              "zIndex": 2,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "width": "100%",
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#F4F4F4",
+                  "borderRadius": 99,
+                  "borderWidth": 1,
+                  "elevation": 4,
+                  "flexDirection": "row",
+                  "flexShrink": 0,
+                  "gap": 10,
+                  "justifyContent": "flex-end",
+                  "marginLeft": -60,
+                  "marginRight": 16,
+                  "opacity": 0.84,
+                  "overflow": "hidden",
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#D2D2D2",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "500",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Відзначай свої досягнення та перемоги
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#FAFAFA",
+                  "borderColor": "#C4E835",
+                  "borderRadius": 99,
+                  "borderWidth": 3,
+                  "elevation": 4,
+                  "flexDirection": "column",
+                  "flexShrink": 0,
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "marginRight": 16,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                  "width": 236,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#4A4A4A",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "600",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Організуй свої книжки 📚
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#F4F4F4",
+                  "borderRadius": 99,
+                  "borderWidth": 1,
+                  "elevation": 4,
+                  "flexDirection": "row",
+                  "flexShrink": 0,
+                  "gap": 10,
+                  "justifyContent": "flex-end",
+                  "marginRight": -60,
+                  "opacity": 0.84,
+                  "overflow": "hidden",
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#D2D2D2",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "500",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Відзначай свої досягнення та перемоги
+              </Text>
+            </View>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "marginLeft": -66,
+                "marginTop": 16,
+                "width": "100%",
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#F4F4F4",
+                  "borderRadius": 99,
+                  "borderWidth": 1,
+                  "elevation": 4,
+                  "flexDirection": "row",
+                  "flexShrink": 0,
+                  "gap": 10,
+                  "justifyContent": "flex-end",
+                  "marginLeft": -60,
+                  "marginRight": 16,
+                  "opacity": 0.84,
+                  "overflow": "hidden",
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#D2D2D2",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "500",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Досліджуй нові горизонти разом
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#FAFAFA",
+                  "borderColor": "#C4E835",
+                  "borderRadius": 99,
+                  "borderWidth": 3,
+                  "elevation": 4,
+                  "flexDirection": "column",
+                  "flexShrink": 0,
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#4A4A4A",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "600",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Трекінгуй читацький прогрес 📈
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#F4F4F4",
+                  "borderRadius": 99,
+                  "borderWidth": 1,
+                  "elevation": 4,
+                  "flexDirection": "row",
+                  "flexShrink": 0,
+                  "gap": 10,
+                  "justifyContent": "flex-end",
+                  "marginLeft": 16,
+                  "marginRight": -60,
+                  "opacity": 0.84,
+                  "overflow": "hidden",
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#D2D2D2",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "500",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Досліджуй нові горизонти разом
+              </Text>
+            </View>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "marginLeft": 80,
+                "marginTop": 16,
+                "width": "100%",
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#F4F4F4",
+                  "borderRadius": 99,
+                  "borderWidth": 1,
+                  "elevation": 4,
+                  "flexDirection": "row",
+                  "flexShrink": 0,
+                  "gap": 10,
+                  "justifyContent": "flex-end",
+                  "marginLeft": -60,
+                  "marginRight": 16,
+                  "opacity": 0.84,
+                  "overflow": "hidden",
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#D2D2D2",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "500",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Покращуй свої навички щодня
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#FAFAFA",
+                  "borderColor": "#C4E835",
+                  "borderRadius": 99,
+                  "borderWidth": 3,
+                  "elevation": 4,
+                  "flexDirection": "column",
+                  "flexShrink": 0,
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                  "width": 227,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#4A4A4A",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "600",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Знаходь однодумців 🫂
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#F4F4F4",
+                  "borderRadius": 99,
+                  "borderWidth": 1,
+                  "elevation": 4,
+                  "flexDirection": "row",
+                  "flexShrink": 0,
+                  "gap": 10,
+                  "justifyContent": "flex-end",
+                  "marginLeft": 16,
+                  "marginRight": -60,
+                  "opacity": 0.84,
+                  "overflow": "hidden",
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 8,
+                  "position": "relative",
+                  "shadowColor": "#1B1C1D",
+                  "shadowOffset": {
+                    "height": 2,
+                    "width": 0,
+                  },
+                  "shadowOpacity": 0.05,
+                  "shadowRadius": 20,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#D2D2D2",
+                    "fontFamily": "Montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "500",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Покращуй свої навички щодня
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "column",
+              "marginTop": 60,
+              "paddingHorizontal": 16,
+              "position": "relative",
+              "zIndex": 2,
+            }
+          }
+        >
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "alignItems": "center",
+                "alignSelf": "stretch",
+                "backgroundColor": "#D5EF70",
+                "borderRadius": 99,
+                "flexDirection": "row",
+                "gap": 8,
+                "height": 45,
+                "justifyContent": "center",
+                "opacity": 1,
+                "paddingHorizontal": 24,
+                "paddingVertical": 12,
+                "position": "relative",
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#4A4A4A",
+                  "fontFamily": "Montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 21,
+                }
+              }
+            >
+              Створити акаунт
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "marginTop": 32,
+                "position": "relative",
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#6B6B6B",
+                  "fontSize": 14,
+                  "fontWeight": "400",
+                }
+              }
+            >
+              Вже маєте акаунт?
+            </Text>
+            <View
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={false}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#746FEF",
+                    "fontSize": 14,
+                    "fontWeight": "600",
+                  }
+                }
+              >
+                 Увійти
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+    </RCTScrollView>
+  </RCTSafeAreaView>
+</View>
+`;
